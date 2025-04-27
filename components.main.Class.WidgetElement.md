@@ -2,7 +2,7 @@
 
 # Class: WidgetElement
 
-Defined in: [src/components/main.ts:62](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L62)
+Defined in: [src/components/main.ts:62](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L62)
 
 Main addons widget Lit web component
 
@@ -16,7 +16,7 @@ Main addons widget Lit web component
 
 > **new WidgetElement**(): `WidgetElement`
 
-Defined in: [src/components/main.ts:298](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L298)
+Defined in: [src/components/main.ts:298](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L298)
 
 #### Returns
 
@@ -32,7 +32,7 @@ Defined in: [src/components/main.ts:298](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **addonsPerPage**: `number` = `8`
 
-Defined in: [src/components/main.ts:252](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L252)
+Defined in: [src/components/main.ts:252](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L252)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/components/main.ts:252](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > `static` **languages**: `string`[]
 
-Defined in: [src/components/main.ts:222](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L222)
+Defined in: [src/components/main.ts:222](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L222)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/components/main.ts:222](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_clear**(): `void`
 
-Defined in: [src/components/main.ts:324](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L324)
+Defined in: [src/components/main.ts:324](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L324)
 
 #### Returns
 
@@ -60,7 +60,7 @@ Defined in: [src/components/main.ts:324](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_goBack**(): `void`
 
-Defined in: [src/components/main.ts:310](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L310)
+Defined in: [src/components/main.ts:310](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L310)
 
 #### Returns
 
@@ -72,7 +72,7 @@ Defined in: [src/components/main.ts:310](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_goToDetail**(`addon`): `void`
 
-Defined in: [src/components/main.ts:314](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L314)
+Defined in: [src/components/main.ts:314](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L314)
 
 #### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [src/components/main.ts:314](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_localeChanged**(`event`): `void`
 
-Defined in: [src/components/main.ts:336](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L336)
+Defined in: [src/components/main.ts:336](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L336)
 
 #### Parameters
 
@@ -108,7 +108,7 @@ Defined in: [src/components/main.ts:336](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_removeStyles**(`element`): `void`
 
-Defined in: [src/components/main.ts:413](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L413)
+Defined in: [src/components/main.ts:413](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L413)
 
 #### Parameters
 
@@ -126,7 +126,7 @@ Defined in: [src/components/main.ts:413](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_renderDetail**(): `HTMLDivElement`
 
-Defined in: [src/components/main.ts:448](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L448)
+Defined in: [src/components/main.ts:448](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L448)
 
 #### Returns
 
@@ -138,7 +138,7 @@ Defined in: [src/components/main.ts:448](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_renderFooter**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:457](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L457)
+Defined in: [src/components/main.ts:457](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L457)
 
 #### Returns
 
@@ -150,7 +150,7 @@ Defined in: [src/components/main.ts:457](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_renderHeader**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:345](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L345)
+Defined in: [src/components/main.ts:345](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L345)
 
 #### Returns
 
@@ -162,7 +162,7 @@ Defined in: [src/components/main.ts:345](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_renderOverview**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:433](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L433)
+Defined in: [src/components/main.ts:433](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L433)
 
 Rendering function for cards of widget in #content
 tabindex has to be present in <a> element because it has no href
@@ -179,7 +179,7 @@ tabindex has to be present in <a> element because it has no href
 
 > **\_renderPreview**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:400](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L400)
+Defined in: [src/components/main.ts:400](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L400)
 
 #### Returns
 
@@ -191,7 +191,7 @@ Defined in: [src/components/main.ts:400](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_retrievePerex**(`addon`): `HTMLParagraphElement`
 
-Defined in: [src/components/main.ts:421](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L421)
+Defined in: [src/components/main.ts:421](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L421)
 
 #### Parameters
 
@@ -209,7 +209,7 @@ Defined in: [src/components/main.ts:421](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_search**(): `void`
 
-Defined in: [src/components/main.ts:330](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L330)
+Defined in: [src/components/main.ts:330](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L330)
 
 #### Returns
 
@@ -221,7 +221,7 @@ Defined in: [src/components/main.ts:330](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_updateCategory**(`e`): `void`
 
-Defined in: [src/components/main.ts:319](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L319)
+Defined in: [src/components/main.ts:319](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L319)
 
 #### Parameters
 
@@ -239,7 +239,7 @@ Defined in: [src/components/main.ts:319](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **render**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:478](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L478)
+Defined in: [src/components/main.ts:478](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L478)
 
 Invoked on each update to perform rendering tasks. This method may return
 any value renderable by lit-html's `ChildPart` - typically a
@@ -260,7 +260,7 @@ the element to update.
 
 > `static` **styles**: `CSSResult`
 
-Defined in: [src/components/main.ts:63](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/93ac97619325bd88f02efed1e5a929bcca03ad51/src/components/main.ts#L63)
+Defined in: [src/components/main.ts:63](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6c1373686e834f4b8500601992bff3922309da30/src/components/main.ts#L63)
 
 Array of styles to apply to the element. The styles should be defined
 using the css tag function, via constructible stylesheets, or
