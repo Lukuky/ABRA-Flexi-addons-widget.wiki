@@ -4,7 +4,7 @@
 
 > **WidgetState** = `"overview"` \| `"detail"`
 
-Defined in: [src/components/main.ts:34](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/3cbe603211f7cb59820594689d180d969c28ed35/src/components/main.ts#L34)
+Defined in: [src/components/main.ts:34](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/5ac0efb72eba786564451968704437c07b86ebc5/src/components/main.ts#L34)
 
 Two only possible states of the widget
 overview ~ of all/filtered addons, paginated
