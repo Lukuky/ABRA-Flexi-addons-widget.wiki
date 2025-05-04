@@ -2,7 +2,7 @@
 
 # Interface: AddonsSearch
 
-Defined in: [src/components/main.ts:72](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L72)
+Defined in: [src/components/main.ts:72](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L72)
 
 Addons response structure from Flexibee API
 include only used informations
@@ -13,7 +13,7 @@ include only used informations
 
 > **content**: [`Addon`](../wiki/components.main.%3Cinternal%3E.Interface.Addon)[]
 
-Defined in: [src/components/main.ts:74](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L74)
+Defined in: [src/components/main.ts:74](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L74)
 
 ***
 
@@ -21,4 +21,4 @@ Defined in: [src/components/main.ts:74](https://github.com/Lukuky/ABRA-Flexi-add
 
 > **totalPages**: `number`
 
-Defined in: [src/components/main.ts:73](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L73)
+Defined in: [src/components/main.ts:73](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L73)

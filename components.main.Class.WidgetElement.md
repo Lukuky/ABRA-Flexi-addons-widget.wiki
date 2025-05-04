@@ -2,7 +2,7 @@
 
 # Class: WidgetElement
 
-Defined in: [src/components/main.ts:82](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L82)
+Defined in: [src/components/main.ts:82](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L82)
 
 Main addons widget Lit web component
 
@@ -32,7 +32,7 @@ Defined in: node\_modules/@lit/reactive-element/development/reactive-element.d.t
 
 > **\_TaskCategories**: `Task`\<readonly \[\], [`Category`](../wiki/components.main.%3Cinternal%3E.Interface.Category)[]\>
 
-Defined in: [src/components/main.ts:331](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L331)
+Defined in: [src/components/main.ts:331](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L331)
 
 Task fetching all addons categories from Flexibee API to component's state
 
@@ -42,7 +42,7 @@ Task fetching all addons categories from Flexibee API to component's state
 
 > **addonsPerPage**: `number` = `8`
 
-Defined in: [src/components/main.ts:304](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L304)
+Defined in: [src/components/main.ts:304](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L304)
 
 Maximum amount of addons on one page of overview
 
@@ -52,7 +52,7 @@ Maximum amount of addons on one page of overview
 
 > `static` **styles**: `CSSResult`
 
-Defined in: [src/components/main.ts:89](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L89)
+Defined in: [src/components/main.ts:89](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L89)
 
 All styles applied to widget component
 Changes only able with rewriting styles for addons-widget selector
@@ -68,7 +68,7 @@ or by specifying undefined CSS variables rewriting default values
 
 > **\_goBack**(): `void`
 
-Defined in: [src/components/main.ts:395](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L395)
+Defined in: [src/components/main.ts:395](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L395)
 
 Change state (from detail) to overview
 
@@ -82,7 +82,7 @@ Change state (from detail) to overview
 
 > **\_goToDetail**(`addon`): `void`
 
-Defined in: [src/components/main.ts:403](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L403)
+Defined in: [src/components/main.ts:403](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L403)
 
 Change state to detail and set addon to be shown
 
@@ -104,7 +104,7 @@ Addon to be shown in detail
 
 > **\_localeCategoryName**(`category`): `string`
 
-Defined in: [src/components/main.ts:471](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L471)
+Defined in: [src/components/main.ts:471](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L471)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [src/components/main.ts:471](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_localeChanged**(`event`): `void`
 
-Defined in: [src/components/main.ts:466](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L466)
+Defined in: [src/components/main.ts:466](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L466)
 
 Changing locale according to window.location URL
 
@@ -144,7 +144,7 @@ Event to target select element with locale codes
 
 > **\_removeStyles**(`element`): `void`
 
-Defined in: [src/components/main.ts:442](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L442)
+Defined in: [src/components/main.ts:442](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L442)
 
 Remove all style elements and attributes from element subtree including color attribute
 Used for unify descriptions and perexes from Flexibee API
@@ -167,7 +167,7 @@ root of DOM subtree to have removed styles
 
 > **\_renderDetail**(): `HTMLDivElement`
 
-Defined in: [src/components/main.ts:576](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L576)
+Defined in: [src/components/main.ts:576](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L576)
 
 Render detail of selected addon as a component content
 
@@ -183,7 +183,7 @@ style unified description of addon
 
 > **\_renderFooter**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:589](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L589)
+Defined in: [src/components/main.ts:589](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L589)
 
 Render footer for both widget states
 
@@ -199,7 +199,7 @@ footer element centered with pager (overview) or install button (detail)
 
 > **\_renderHeader**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:491](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L491)
+Defined in: [src/components/main.ts:491](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L491)
 
 Compose header of the component for both widget states
 
@@ -215,7 +215,7 @@ HTML with component header
 
 > **\_renderOverview**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:557](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L557)
+Defined in: [src/components/main.ts:557](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L557)
 
 Render function for cards of widget in #content
 tabindex has to be present in <a> element because it has no href
@@ -232,7 +232,7 @@ tabindex has to be present in <a> element because it has no href
 
 > **\_renderPreview**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:539](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L539)
+Defined in: [src/components/main.ts:539](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L539)
 
 Render component content in pseudo-state of loading fetching addons
 Composed to have layout style same as result
@@ -249,7 +249,7 @@ Composed to have layout style same as result
 
 > **\_resetSearch**(): `void`
 
-Defined in: [src/components/main.ts:421](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L421)
+Defined in: [src/components/main.ts:421](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L421)
 
 Reset page number to zero and setting search phrase to empty string
 
@@ -263,7 +263,7 @@ Reset page number to zero and setting search phrase to empty string
 
 > **\_retrievePerex**(`addon`): `HTMLParagraphElement`
 
-Defined in: [src/components/main.ts:455](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L455)
+Defined in: [src/components/main.ts:455](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L455)
 
 Getting perex out of addon fetched from Flexibee API
 
@@ -287,7 +287,7 @@ addon perex in HTML
 
 > **\_search**(): `void`
 
-Defined in: [src/components/main.ts:431](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L431)
+Defined in: [src/components/main.ts:431](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L431)
 
 Set searchPhrase from text input (and cause fetching new addons)
 Nulling the page number
@@ -302,7 +302,7 @@ Nulling the page number
 
 > **\_searchOnEnter**(`e`): `void`
 
-Defined in: [src/components/main.ts:480](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L480)
+Defined in: [src/components/main.ts:480](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L480)
 
 #### Parameters
 
@@ -320,7 +320,7 @@ Defined in: [src/components/main.ts:480](https://github.com/Lukuky/ABRA-Flexi-ad
 
 > **\_updateCategory**(`e`): `void`
 
-Defined in: [src/components/main.ts:413](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L413)
+Defined in: [src/components/main.ts:413](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L413)
 
 Update category on categories select element change
 Nulling the page number
@@ -343,7 +343,7 @@ Event for targeting select for the value
 
 > **connectedCallback**(): `void`
 
-Defined in: [src/components/main.ts:381](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L381)
+Defined in: [src/components/main.ts:381](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L381)
 
 Fetch categories after connecting to DOM
 
@@ -361,7 +361,7 @@ Fetch categories after connecting to DOM
 
 > **render**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/main.ts:616](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/d6327997f69a0a76fcee37044ddb3942341bca2d/src/components/main.ts#L616)
+Defined in: [src/components/main.ts:616](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/e1c65f43be5f677e0033dc2b489efd9af822d816/src/components/main.ts#L616)
 
 Main render function composing all render functions
 Lit library use this function as component content default
