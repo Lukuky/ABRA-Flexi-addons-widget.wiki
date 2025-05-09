@@ -1,7 +1,6 @@
-# TSDoc GitHub Wiki Example
+# TSDoc GitHub Wiki
 
 ## Modules
 
-- [components/loader](../wiki/components.loader)
-- [components/main](../wiki/components.main)
-- [index](../wiki/index)
+- [loader](../wiki/loader)
+- [main](../wiki/main)
