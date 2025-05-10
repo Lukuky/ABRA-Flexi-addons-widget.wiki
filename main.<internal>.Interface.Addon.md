@@ -2,7 +2,7 @@
 
 # Interface: Addon
 
-Defined in: [src/main.ts:70](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L70)
+Defined in: [src/main.ts:70](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L70)
 
 Addons informations
 keys from Flexibee API
@@ -14,7 +14,7 @@ include only used keys, not all from API response
 
 > **active**: `boolean`
 
-Defined in: [src/main.ts:71](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L71)
+Defined in: [src/main.ts:71](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L71)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/main.ts:71](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **api**: `boolean`
 
-Defined in: [src/main.ts:72](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L72)
+Defined in: [src/main.ts:72](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L72)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/main.ts:72](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **categories**: `string`[]
 
-Defined in: [src/main.ts:73](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L73)
+Defined in: [src/main.ts:73](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L73)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/main.ts:73](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **code**: `string`
 
-Defined in: [src/main.ts:74](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L74)
+Defined in: [src/main.ts:74](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L74)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/main.ts:74](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **description**: `string`
 
-Defined in: [src/main.ts:75](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L75)
+Defined in: [src/main.ts:75](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L75)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/main.ts:75](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **developer**: `string`
 
-Defined in: [src/main.ts:76](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L76)
+Defined in: [src/main.ts:76](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L76)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/main.ts:76](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **hasPrice**: `boolean`
 
-Defined in: [src/main.ts:77](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L77)
+Defined in: [src/main.ts:77](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L77)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/main.ts:77](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **id**: `Number`
 
-Defined in: [src/main.ts:78](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L78)
+Defined in: [src/main.ts:78](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L78)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/main.ts:78](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **installScript**: `string`
 
-Defined in: [src/main.ts:79](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L79)
+Defined in: [src/main.ts:79](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L79)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [src/main.ts:79](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **linkMore**: `string`
 
-Defined in: [src/main.ts:80](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L80)
+Defined in: [src/main.ts:80](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L80)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [src/main.ts:80](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **name**: `string`
 
-Defined in: [src/main.ts:81](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L81)
+Defined in: [src/main.ts:81](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L81)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [src/main.ts:81](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **partner**: [`Partner`](../wiki/main.%3Cinternal%3E.Interface.Partner)
 
-Defined in: [src/main.ts:82](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L82)
+Defined in: [src/main.ts:82](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L82)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [src/main.ts:82](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **perex**: `string`
 
-Defined in: [src/main.ts:83](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L83)
+Defined in: [src/main.ts:83](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L83)
 
 ***
 
@@ -118,7 +118,7 @@ Defined in: [src/main.ts:83](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **photo**: `URL`
 
-Defined in: [src/main.ts:84](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L84)
+Defined in: [src/main.ts:84](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L84)
 
 ***
 
@@ -126,7 +126,7 @@ Defined in: [src/main.ts:84](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **uninstallScript**: `string`
 
-Defined in: [src/main.ts:85](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L85)
+Defined in: [src/main.ts:85](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L85)
 
 ***
 
@@ -134,7 +134,7 @@ Defined in: [src/main.ts:85](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **variants**: `string`[]
 
-Defined in: [src/main.ts:86](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L86)
+Defined in: [src/main.ts:86](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L86)
 
 ***
 
@@ -142,4 +142,4 @@ Defined in: [src/main.ts:86](https://github.com/Lukuky/ABRA-Flexi-addons-widget/
 
 > **www**: `string`
 
-Defined in: [src/main.ts:87](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7aefc21ef161246d4399ae394358e526cdd8d5ad/src/main.ts#L87)
+Defined in: [src/main.ts:87](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/a3c0e9ee5b3f142650550c17086ee794980f503f/src/main.ts#L87)
