@@ -2,7 +2,7 @@
 
 # Class: LoaderElement
 
-Defined in: [src/loader.ts:8](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7f9d48d83616e3c5914b798ac3190f23bee873d7/src/loader.ts#L8)
+Defined in: [src/loader.ts:8](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/0cbdc1ca568fb3976b78072b76afc42d89bf6718/src/loader.ts#L8)
 
 ## Extends
 
@@ -30,7 +30,7 @@ Defined in: node\_modules/@lit/reactive-element/development/reactive-element.d.t
 
 > **size**: `number` = `6`
 
-Defined in: [src/loader.ts:33](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7f9d48d83616e3c5914b798ac3190f23bee873d7/src/loader.ts#L33)
+Defined in: [src/loader.ts:33](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/0cbdc1ca568fb3976b78072b76afc42d89bf6718/src/loader.ts#L33)
 
 ## rendering
 
@@ -38,7 +38,7 @@ Defined in: [src/loader.ts:33](https://github.com/Lukuky/ABRA-Flexi-addons-widge
 
 > **render**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/loader.ts:35](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7f9d48d83616e3c5914b798ac3190f23bee873d7/src/loader.ts#L35)
+Defined in: [src/loader.ts:35](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/0cbdc1ca568fb3976b78072b76afc42d89bf6718/src/loader.ts#L35)
 
 Invoked on each update to perform rendering tasks. This method may return
 any value renderable by lit-html's `ChildPart` - typically a
@@ -59,7 +59,7 @@ the element to update.
 
 > `static` **styles**: `CSSResult`
 
-Defined in: [src/loader.ts:9](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/7f9d48d83616e3c5914b798ac3190f23bee873d7/src/loader.ts#L9)
+Defined in: [src/loader.ts:9](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/0cbdc1ca568fb3976b78072b76afc42d89bf6718/src/loader.ts#L9)
 
 Array of styles to apply to the element. The styles should be defined
 using the css tag function, via constructible stylesheets, or
