@@ -4,7 +4,7 @@
 
 > **removeRedundantHTML**(`element`): `void`
 
-Defined in: [src/components/addons-widget/utils.ts:12](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/utils.ts#L12)
+Defined in: [src/components/addons-widget/utils.ts:12](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/07185c54570ef20bc11efb05122c08e8c99cceae/src/components/addons-widget/utils.ts#L12)
 
 Removes all style elements and attributes from an element's subtree, including the `color` attribute.
 

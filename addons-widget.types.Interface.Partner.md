@@ -2,7 +2,7 @@
 
 # Interface: Partner
 
-Defined in: [src/components/addons-widget/types.ts:28](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/types.ts#L28)
+Defined in: [src/components/addons-widget/types.ts:28](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/07185c54570ef20bc11efb05122c08e8c99cceae/src/components/addons-widget/types.ts#L28)
 
 Represents a partner associated with an addon.
 
@@ -14,7 +14,7 @@ Partners provide additional information about the addon, such as branding and li
 
 > **id**: `number`
 
-Defined in: [src/components/addons-widget/types.ts:29](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/types.ts#L29)
+Defined in: [src/components/addons-widget/types.ts:29](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/07185c54570ef20bc11efb05122c08e8c99cceae/src/components/addons-widget/types.ts#L29)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/components/addons-widget/types.ts:29](https://github.com/Lukuky
 
 > **logo**: `string`
 
-Defined in: [src/components/addons-widget/types.ts:30](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/types.ts#L30)
+Defined in: [src/components/addons-widget/types.ts:30](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/07185c54570ef20bc11efb05122c08e8c99cceae/src/components/addons-widget/types.ts#L30)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/components/addons-widget/types.ts:30](https://github.com/Lukuky
 
 > **name**: `string`
 
-Defined in: [src/components/addons-widget/types.ts:31](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/types.ts#L31)
+Defined in: [src/components/addons-widget/types.ts:31](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/07185c54570ef20bc11efb05122c08e8c99cceae/src/components/addons-widget/types.ts#L31)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [src/components/addons-widget/types.ts:31](https://github.com/Lukuky
 
 > **url**: `string`
 
-Defined in: [src/components/addons-widget/types.ts:32](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/types.ts#L32)
+Defined in: [src/components/addons-widget/types.ts:32](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/07185c54570ef20bc11efb05122c08e8c99cceae/src/components/addons-widget/types.ts#L32)
