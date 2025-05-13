@@ -4,7 +4,7 @@
 
 > **createTaskAddons**(`component`): `Task`\<readonly \[`any`, `any`, `any`, `any`, `any`, `any`, `any`, `any`, `any`\], `void`\>
 
-Defined in: [src/components/addons-widget/tasks.ts:41](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/f4109c559c00d0e286f6d851a4622758ac88de56/src/components/addons-widget/tasks.ts#L41)
+Defined in: [src/components/addons-widget/tasks.ts:41](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/tasks.ts#L41)
 
 Creates a task to fetch addons.
 

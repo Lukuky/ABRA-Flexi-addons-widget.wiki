@@ -4,7 +4,7 @@
 
 > **localeCategoryName**(`category`, `locale`): `string`
 
-Defined in: [src/components/addons-widget/utils.ts:54](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/f4109c559c00d0e286f6d851a4622758ac88de56/src/components/addons-widget/utils.ts#L54)
+Defined in: [src/components/addons-widget/utils.ts:54](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/utils.ts#L54)
 
 Retrieves the localized name of a category based on the selected locale.
 

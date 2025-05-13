@@ -4,7 +4,7 @@
 
 > **createAbsoluteLink**(`url`): `string`
 
-Defined in: [src/components/addons-widget/utils.ts:73](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/f4109c559c00d0e286f6d851a4622758ac88de56/src/components/addons-widget/utils.ts#L73)
+Defined in: [src/components/addons-widget/utils.ts:73](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/36a00a6331023b9d62e920ebb466a43c7d44bac9/src/components/addons-widget/utils.ts#L73)
 
 Converts a URL to an absolute link.
 
