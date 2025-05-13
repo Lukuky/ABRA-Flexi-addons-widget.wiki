@@ -4,7 +4,7 @@
 
 > **createTaskUninstall**(`component`): `Task`\<readonly \[\], `void`\>
 
-Defined in: [src/components/addons-widget/tasks.ts:122](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/07185c54570ef20bc11efb05122c08e8c99cceae/src/components/addons-widget/tasks.ts#L122)
+Defined in: [src/components/addons-widget/tasks.ts:122](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/1a23b7a4c9ad4d20d9f5a83c75a4a7bbbb2f2bd9/src/components/addons-widget/tasks.ts#L122)
 
 Creates a task to simulate the uninstallation of an addon.
 

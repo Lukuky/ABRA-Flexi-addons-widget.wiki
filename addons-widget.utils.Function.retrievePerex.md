@@ -4,7 +4,7 @@
 
 > **retrievePerex**(`addon`): `HTMLElement`
 
-Defined in: [src/components/addons-widget/utils.ts:36](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/07185c54570ef20bc11efb05122c08e8c99cceae/src/components/addons-widget/utils.ts#L36)
+Defined in: [src/components/addons-widget/utils.ts:36](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/1a23b7a4c9ad4d20d9f5a83c75a4a7bbbb2f2bd9/src/components/addons-widget/utils.ts#L36)
 
 Retrieves the perex (short description) from an addon and returns it as an HTML element.
 
