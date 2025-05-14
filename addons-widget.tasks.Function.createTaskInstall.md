@@ -4,7 +4,7 @@
 
 > **createTaskInstall**(`component`): `Task`\<readonly \[\], `void`\>
 
-Defined in: [src/components/addons-widget/tasks.ts:90](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/1a23b7a4c9ad4d20d9f5a83c75a4a7bbbb2f2bd9/src/components/addons-widget/tasks.ts#L90)
+Defined in: [src/components/addons-widget/tasks.ts:90](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/be7ffa7eebc052dfa2e6675a04cdebe58a6c096a/src/components/addons-widget/tasks.ts#L90)
 
 Creates a task to simulate the installation of an addon.
 
