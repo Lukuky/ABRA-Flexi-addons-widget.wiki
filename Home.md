@@ -6,7 +6,10 @@ However, it can also be utilized by anyone for presenting addons on personal web
 
 ## License
 
-This project is licensed under the [MIT License](../wiki/_media/LICENSE). Refer to the [third-party notice](../wiki/_media/thirdPartyNotice.json) for information about the licenses of the packages used.
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+Third-party libraries used in this project are licensed under their respective licenses.
+See the `thirdPartyNotice.json` file for more information.
 
 ## Technology Stack
 
@@ -112,6 +115,8 @@ Run all tests located in the `/src/test` directory:
 ```bash
 npm run test
 ```
+
+Full code converage report is generated in the `/coverage` directory.
 
 For the first run on your machine, install the Playwright browser launchers:
 ```bash

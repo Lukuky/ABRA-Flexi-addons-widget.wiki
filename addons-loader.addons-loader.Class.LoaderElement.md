@@ -2,7 +2,7 @@
 
 # Class: LoaderElement
 
-Defined in: [src/components/addons-loader/addons-loader.ts:19](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/be7ffa7eebc052dfa2e6675a04cdebe58a6c096a/src/components/addons-loader/addons-loader.ts#L19)
+Defined in: [src/components/addons-loader/addons-loader.ts:19](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/21a64dcde83e7a44c0ddb4d3ca085d8dfae09516/src/components/addons-loader/addons-loader.ts#L19)
 
 A reusable loader component for displaying a spinning animation.
 
@@ -41,7 +41,7 @@ Defined in: node\_modules/@lit/reactive-element/development/reactive-element.d.t
 
 > **size**: `number` = `6`
 
-Defined in: [src/components/addons-loader/addons-loader.ts:44](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/be7ffa7eebc052dfa2e6675a04cdebe58a6c096a/src/components/addons-loader/addons-loader.ts#L44)
+Defined in: [src/components/addons-loader/addons-loader.ts:44](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/21a64dcde83e7a44c0ddb4d3ca085d8dfae09516/src/components/addons-loader/addons-loader.ts#L44)
 
 ## rendering
 
@@ -49,7 +49,7 @@ Defined in: [src/components/addons-loader/addons-loader.ts:44](https://github.co
 
 > **render**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/addons-loader/addons-loader.ts:46](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/be7ffa7eebc052dfa2e6675a04cdebe58a6c096a/src/components/addons-loader/addons-loader.ts#L46)
+Defined in: [src/components/addons-loader/addons-loader.ts:46](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/21a64dcde83e7a44c0ddb4d3ca085d8dfae09516/src/components/addons-loader/addons-loader.ts#L46)
 
 Invoked on each update to perform rendering tasks. This method may return
 any value renderable by lit-html's `ChildPart` - typically a
@@ -70,7 +70,7 @@ the element to update.
 
 > `static` **styles**: `CSSResult`
 
-Defined in: [src/components/addons-loader/addons-loader.ts:20](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/be7ffa7eebc052dfa2e6675a04cdebe58a6c096a/src/components/addons-loader/addons-loader.ts#L20)
+Defined in: [src/components/addons-loader/addons-loader.ts:20](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/21a64dcde83e7a44c0ddb4d3ca085d8dfae09516/src/components/addons-loader/addons-loader.ts#L20)
 
 Array of styles to apply to the element. The styles should be defined
 using the css tag function, via constructible stylesheets, or

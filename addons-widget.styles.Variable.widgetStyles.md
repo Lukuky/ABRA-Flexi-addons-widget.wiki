@@ -4,7 +4,7 @@
 
 > `const` **widgetStyles**: `CSSResult`
 
-Defined in: [src/components/addons-widget/styles.ts:15](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/be7ffa7eebc052dfa2e6675a04cdebe58a6c096a/src/components/addons-widget/styles.ts#L15)
+Defined in: [src/components/addons-widget/styles.ts:15](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/21a64dcde83e7a44c0ddb4d3ca085d8dfae09516/src/components/addons-widget/styles.ts#L15)
 
 Styles for the `addons-widget` component.
 
