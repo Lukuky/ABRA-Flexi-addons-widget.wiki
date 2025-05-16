@@ -2,7 +2,7 @@
 
 # Class: WidgetElement
 
-Defined in: [src/components/addons-widget/addons-widget.ts:31](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L31)
+Defined in: [src/components/addons-widget/addons-widget.ts:31](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L31)
 
 Main addons widget Lit web component.
 
@@ -42,7 +42,7 @@ Defined in: node\_modules/@lit/reactive-element/development/reactive-element.d.t
 
 > **addonsPerPage**: `number` = `12`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:37](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L37)
+Defined in: [src/components/addons-widget/addons-widget.ts:37](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L37)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/components/addons-widget/addons-widget.ts:37](https://github.co
 
 > `optional` **installEndpoint**: `string`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:38](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L38)
+Defined in: [src/components/addons-widget/addons-widget.ts:38](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L38)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/components/addons-widget/addons-widget.ts:38](https://github.co
 
 > **localeSelect**: `boolean` = `false`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:39](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L39)
+Defined in: [src/components/addons-widget/addons-widget.ts:39](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L39)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/components/addons-widget/addons-widget.ts:39](https://github.co
 
 > `optional` **partnerId**: `number`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:40](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L40)
+Defined in: [src/components/addons-widget/addons-widget.ts:40](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L40)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/components/addons-widget/addons-widget.ts:40](https://github.co
 
 > **\_goBack**(): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:82](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L82)
+Defined in: [src/components/addons-widget/addons-widget.ts:82](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L82)
 
 Changes the widget state to 'overview'.
 Resets installation and uninstallation cycles.
@@ -89,7 +89,7 @@ Resets installation and uninstallation cycles.
 
 > **\_goToDetail**(`event`): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:92](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L92)
+Defined in: [src/components/addons-widget/addons-widget.ts:92](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L92)
 
 Changes the widget state to 'detail' and sets the selected addon.
 
@@ -111,7 +111,7 @@ Event triggered by clicking on an addon card.
 
 > **\_inProgress**(): `boolean`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:178](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L178)
+Defined in: [src/components/addons-widget/addons-widget.ts:178](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L178)
 
 Checks if an installation or uninstallation process is in progress.
 
@@ -127,7 +127,7 @@ True if a process is in progress, otherwise false.
 
 > **\_install**(): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:163](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L163)
+Defined in: [src/components/addons-widget/addons-widget.ts:163](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L163)
 
 Starts the addon installation process.
 
@@ -141,7 +141,7 @@ Starts the addon installation process.
 
 > **\_localeChanged**(`event`): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:136](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L136)
+Defined in: [src/components/addons-widget/addons-widget.ts:136](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L136)
 
 Changes the locale based on the selected value.
 
@@ -163,7 +163,7 @@ Event triggered by changing the locale dropdown.
 
 > **\_onlyByPartnerChanged**(`event`): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:145](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L145)
+Defined in: [src/components/addons-widget/addons-widget.ts:145](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L145)
 
 Changes onlyByPartner state according to checkbox value and reset page number.
 
@@ -185,7 +185,7 @@ Event triggered by changing by-partner checkbox.
 
 > **\_renderAddonTags**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/addons-widget/addons-widget.ts:272](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L272)
+Defined in: [src/components/addons-widget/addons-widget.ts:272](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L272)
 
 Renders the tags for the selected addon.
 
@@ -204,7 +204,7 @@ The addon tags template.
 
 > **\_renderDetail**(): `TemplateResult`\<`1`\> \| `HTMLDivElement`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:365](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L365)
+Defined in: [src/components/addons-widget/addons-widget.ts:365](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L365)
 
 Renders the detail view of the selected addon.
 
@@ -224,7 +224,7 @@ The detail view template.
 
 > **\_renderFooter**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/addons-widget/addons-widget.ts:430](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L430)
+Defined in: [src/components/addons-widget/addons-widget.ts:430](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L430)
 
 Renders the footer of the widget.
 
@@ -244,7 +244,7 @@ The footer template.
 
 > **\_renderHeader**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/addons-widget/addons-widget.ts:192](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L192)
+Defined in: [src/components/addons-widget/addons-widget.ts:192](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L192)
 
 Renders the header of the widget.
 
@@ -264,7 +264,7 @@ The header template.
 
 > **\_renderOverview**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/addons-widget/addons-widget.ts:299](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L299)
+Defined in: [src/components/addons-widget/addons-widget.ts:299](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L299)
 
 Renders the overview of addons.
 
@@ -284,7 +284,7 @@ The overview template.
 
 > **\_renderSearchFilters**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/addons-widget/addons-widget.ts:228](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L228)
+Defined in: [src/components/addons-widget/addons-widget.ts:228](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L228)
 
 Renders the search filters section.
 
@@ -304,7 +304,7 @@ The search filters template.
 
 > **\_resetSearch**(): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:113](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L113)
+Defined in: [src/components/addons-widget/addons-widget.ts:113](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L113)
 
 Resets the search phrase and selected category.
 
@@ -318,7 +318,7 @@ Resets the search phrase and selected category.
 
 > **\_search**(): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:127](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L127)
+Defined in: [src/components/addons-widget/addons-widget.ts:127](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L127)
 
 Sets the search phrase from the input field and resets the page number.
 
@@ -332,7 +332,7 @@ Sets the search phrase from the input field and resets the page number.
 
 > **\_searchOnEnter**(`e`): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:154](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L154)
+Defined in: [src/components/addons-widget/addons-widget.ts:154](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L154)
 
 Triggers a search when the Enter key is pressed in the search input.
 
@@ -354,7 +354,7 @@ Keyboard event.
 
 > **\_uninstall**(): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:170](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L170)
+Defined in: [src/components/addons-widget/addons-widget.ts:170](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L170)
 
 Starts the addon uninstallation process.
 
@@ -368,7 +368,7 @@ Starts the addon uninstallation process.
 
 > **\_updateCategory**(`e`): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:105](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L105)
+Defined in: [src/components/addons-widget/addons-widget.ts:105](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L105)
 
 Updates the selected category and resets the page number.
 
@@ -390,7 +390,7 @@ Event triggered by changing the category dropdown.
 
 > **render**(): `TemplateResult`\<`1`\>
 
-Defined in: [src/components/addons-widget/addons-widget.ts:503](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L503)
+Defined in: [src/components/addons-widget/addons-widget.ts:503](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L503)
 
 Main render function composing all render functions.
 
@@ -414,7 +414,7 @@ The complete widget template.
 
 > **updated**(`changedProperties`): `void`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:69](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L69)
+Defined in: [src/components/addons-widget/addons-widget.ts:69](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L69)
 
 Called when the component is updated.
 Scrolls the content area to the top after each update.
@@ -441,7 +441,7 @@ Map of changed properties.
 
 > `static` **styles**: `CSSResult` = `widgetStyles`
 
-Defined in: [src/components/addons-widget/addons-widget.ts:34](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/6f76c165c73fcdd6968bb8435be76595cbe3c2fc/src/components/addons-widget/addons-widget.ts#L34)
+Defined in: [src/components/addons-widget/addons-widget.ts:34](https://github.com/Lukuky/ABRA-Flexi-addons-widget/blob/b8246152f5d0f20a967d234f269a31f9fc8f669b/src/components/addons-widget/addons-widget.ts#L34)
 
 Array of styles to apply to the element. The styles should be defined
 using the css tag function, via constructible stylesheets, or
